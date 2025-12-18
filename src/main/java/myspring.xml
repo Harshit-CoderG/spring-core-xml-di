@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:util="http://www.springframework.org/schema/util" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd"> <!-- bean definitions here -->
+
+
+<!-- Constructor Injection -->
+<bean id="product" class="com.jsp.spring_core_xml_di.dto.Product">
+<constructor-arg index="0" value="3242"></constructor-arg>
+<constructor-arg index="1" value="Remote"></constructor-arg>
+<constructor-arg index="2" value="300"></constructor-arg>
+</bean>
+
+<!-- Setter Injection -->
+<bean id="product1" class="com.jsp.spring_core_xml_di.dto.Product">
+<property name="id" value="3246"></property>
+<property name="name" value="Mobile"></property>
+<property name="price" value="1500"></property>
+</bean>
+</beans>
