@@ -80,41 +80,29 @@ Product product1 = (Product) beanFactory.getBean("product1");
 This shows:
 
 - Object creation handled by Spring
-
 - Dependency Injection without using new keyword
 
 ## 🔍 Key Concepts Demonstrated
 - Inversion of Control (IoC)
-
 - Dependency Injection (DI)
-
 - Constructor-based Injection
-
 - Setter-based Injection
-
 - XML-based Spring Configuration
-
 - Loose coupling
 
 ## ❓ Why XML-based DI?
 - Helps understand Spring internals
-
 - Commonly asked in interviews
-
 - Still used in legacy applications
 
 ## 🚀 How to Run
 1. Clone the repository
-
 2. Import as a Maven project
-
 3. Run ProductDriver class
 
 ## 🎯 Learning Outcome
 - Understand how Spring manages beans
-
 - Learn DI using XML configuration
-
 - Understand constructor vs setter injection
 
 ## 👨‍💻 Author
